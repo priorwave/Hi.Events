@@ -1,0 +1,18 @@
+---
+description: At the end of every work session, update .cursor/rules/update_state.mdc so it gives a concise, accurate snapshot of the project state. Write it for a cold LLM start so a new session can continue without asking basic questions. Include any decisions, interfaces, and constraints needed to keep all parts of the project aligned.
+
+Done when:
+	•	The file explains what we are building, how it works today, and what to do next.
+	•	Key contracts and conventions are explicit.
+	•	Open issues, blockers, and owners are listed.
+	•	Instructions to run, test, and deploy are correct and current.
+
+Common mistakes to avoid:
+	•	Vague goals or missing acceptance criteria.
+	•	Hidden assumptions about env vars, secrets, or external services.
+	•	Undocumented breaking changes to APIs, schemas, or scripts.
+	•	Stale “next steps”.
+
+
+alwaysApply: false
+---

@@ -1,0 +1,4 @@
+---
+description: before esch task check the file  .cursor/docs/project_state_sumary.md to understand where we are up to un our progress and upddate the document with progress we have made on each task
+alwaysApply: false
+---

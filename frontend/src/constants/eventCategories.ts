@@ -5,6 +5,7 @@ export const EventCategories = [
     {id: 'FESTIVAL', name: t`Festival`, emoji: '🎉'},
 
     {id: 'MUSIC', name: t`Music`, emoji: '🎵'},
+    {id: 'CINEMA', name: t`Cinema`, emoji: '🎬'},
     {id: 'SPORTS', name: t`Sports`, emoji: '⚽'},
     {id: 'COMEDY', name: t`Comedy`, emoji: '😂'},
     {id: 'THEATER', name: t`Theater`, emoji: '🎭'},

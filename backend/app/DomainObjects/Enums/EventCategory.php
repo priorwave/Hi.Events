@@ -16,6 +16,7 @@ enum EventCategory: string
     case ART = 'ART';
     case COMEDY = 'COMEDY';
     case THEATER = 'THEATER';
+    case CINEMA = 'CINEMA';
 
     // Professional & Learning
     case BUSINESS = 'BUSINESS';
@@ -41,6 +42,7 @@ enum EventCategory: string
             self::ART => __('Art'),
             self::COMEDY => __('Comedy'),
             self::THEATER => __('Theater'),
+            self::CINEMA => __('Cinema'),
             self::BUSINESS => __('Business'),
             self::TECH => __('Tech'),
             self::EDUCATION => __('Education'),
@@ -62,6 +64,7 @@ enum EventCategory: string
             self::ART => '🎨',
             self::COMEDY => '😂',
             self::THEATER => '🎭',
+            self::CINEMA => '🎬',
             self::BUSINESS => '💼',
             self::TECH => '💻',
             self::EDUCATION => '📚',
